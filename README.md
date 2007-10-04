@@ -1,5 +1,7 @@
 # Advisories
 
+- [[RISE-2007002] Borland InterBase Multiple Buffer Overflow Vulnerabilities](https://github.com/risesecurity/advisories/raw/HEAD/RISE-2007002.txt)  
+  Multiple stack-based buffer overflows in Borland InterBase LI 8.0.0.53 through 8.1.0.253, and WI 5.1.1.680 through 8.1.0.257, allow remote attackers to execute arbitrary code via (1) a long service attach request on TCP port 3050 to the (a) SVC_attach or (b) INET_connect function, (2) a long create request on TCP port 3050 to the (c) isc_create_database or (d) jrd8_create_database function, (3) a long attach request on TCP port 3050 to the (e) isc_attach_database or (f) PWD_db_aliased function, or unspecified vectors involving the (4) jrd8_attach_database or (5) expand_filename2 function. Stack-based buffer overflow in Borland InterBase LI 8.0.0.53 through 8.1.0.253 on Linux, and possibly unspecified versions on Solaris, allows remote attackers to execute arbitrary code via a long attach request on TCP port 3050 to the open_marker_file function.
 - [[RISE-2007001] Apple Mac OS X 10.4.x Kernel shared_region_map_file_np() Memory Corruption](https://github.com/risesecurity/advisories/raw/HEAD/RISE-2007001.txt)  
   The shared_region_map_file_np function in Apple Mac OS X 10.4.8 and earlier kernel allows local users to cause a denial of service (memory corruption) via a large mappingCount value.
 - [[RISE-2006002] FreeBSD 5.x Kernel i386_set_ldt() Integer Overflow Vulnerability](https://github.com/risesecurity/advisories/raw/HEAD/RISE-2006002.txt)  

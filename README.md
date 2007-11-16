@@ -1,5 +1,7 @@
 # Advisories
 
+- [[RISE-2007004] Apple Mac OS X 10.4.x Kernel i386_set_ldt() Integer Overflow Vulnerability](https://github.com/risesecurity/advisories/raw/HEAD/RISE-2007004.txt)  
+  Integer overflow in the kernel in Apple Mac OS X 10.4 through 10.4.10 allows local users to execute arbitrary code via a large num_sels argument to the i386_set_ldt system call.
 - [[RISE-2007003] Firebird Relational Database Multiple Buffer Overflow Vulnerabilities](https://github.com/risesecurity/advisories/raw/HEAD/RISE-2007003.txt)  
   Multiple stack-based buffer overflows in Firebird LI 1.5.3.4870 and 1.5.4.4910, and WI 1.5.3.4870 and 1.5.4.4910, allow remote attackers to execute arbitrary code via (1) a long service attach request on TCP port 3050 to the SVC_attach function or (2) unspecified vectors involving the INET_connect function. Multiple stack-based buffer overflows in Firebird LI 2.0.0.12748 and 2.0.1.12855, and WI 2.0.0.12748 and 2.0.1.12855, allow remote attackers to execute arbitrary code via (1) a long attach request on TCP port 3050 to the isc_attach_database function or (2) a long create request on TCP port 3050 to the isc_create_database function.
 - [[RISE-2007002] Borland InterBase Multiple Buffer Overflow Vulnerabilities](https://github.com/risesecurity/advisories/raw/HEAD/RISE-2007002.txt)  

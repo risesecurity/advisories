@@ -1,5 +1,7 @@
 # Advisories
 
+- [[RISE-2008001] Sun Solstice AdminSuite sadmind adm_build_path() Buffer Overflow Vulnerability](https://github.com/risesecurity/advisories/raw/HEAD/RISE-2008001.txt)  
+  Stack-based buffer overflow in the adm_build_path function in sadmind in Sun Solstice AdminSuite on Solaris 8 and 9 allows remote attackers to execute arbitrary code via a crafted request.
 - [[RISE-2007004] Apple Mac OS X 10.4.x Kernel i386_set_ldt() Integer Overflow Vulnerability](https://github.com/risesecurity/advisories/raw/HEAD/RISE-2007004.txt)  
   Integer overflow in the kernel in Apple Mac OS X 10.4 through 10.4.10 allows local users to execute arbitrary code via a large num_sels argument to the i386_set_ldt system call.
 - [[RISE-2007003] Firebird Relational Database Multiple Buffer Overflow Vulnerabilities](https://github.com/risesecurity/advisories/raw/HEAD/RISE-2007003.txt)  
